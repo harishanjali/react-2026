@@ -11,10 +11,10 @@ function App() {
   return (
     <>
       {/* <h1>Hello World!!!</h1> */}
-      <div className='container'>
+      <div className='main-container'>
       <Header/>
       <Sidebar/>
-      <Main uname='dastagiri'/>
+      <Main uname='Harish'/>
       <Footer/>
       </div>
     </>

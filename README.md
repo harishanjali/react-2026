@@ -26,3 +26,13 @@ If you are developing a production application, we recommend using TypeScript wi
 ## useState
     --use to maintain the state of the variable
     --when the state variable value changes, the component will re render
+## counter app
+    --with counter app we can learn the state of the variable
+    --whenever the state changes the component will re render
+
+## livetext app
+    -- with help of this we can learn the on change event on state managment live
+
+## image app
+    --with this we learned how to import an image
+    --and also conditional rendering with ternary opeartor(if test?true :false ) and && only for true

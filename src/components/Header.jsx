@@ -1,8 +1,14 @@
 const Header = ()=>{
     return(
-        <div className="header">
-            <h1>Bnest</h1>
-        </div>
+        <nav class="navbar bg-body-tertiary header">
+            <div class="container-fluid">
+                <a class="navbar-brand text-white fw-bold">Bnest</a>
+                <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </nav>
     )
 }
 

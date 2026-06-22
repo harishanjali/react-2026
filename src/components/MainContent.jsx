@@ -1,3 +1,6 @@
+import Counter from "./Counter"
+import LiveText from "./LiveText"
+import Image from "./Image"
 const Main = (props)=>{
     let {uname} = props
     let test = 'We are Good students'
@@ -15,6 +18,9 @@ const Main = (props)=>{
                     return <p>{each}</p>
                 })
             }
+            <Counter/>
+            <LiveText/>
+            <Image/>
         </div>
     )
 }

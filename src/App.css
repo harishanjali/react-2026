@@ -1,4 +1,4 @@
-.container{
+.main-container{
     display: grid;
     grid-template-columns: 15% 1fr;
     grid-template-areas: 
@@ -11,7 +11,7 @@
     height:12vh;
     width:100%;
     text-align: center;
-    background-color: rgb(30, 187, 124);
+    background-color: rgb(30, 187, 124) !important;
     color: white;
     padding:5px;
     grid-area: header;
