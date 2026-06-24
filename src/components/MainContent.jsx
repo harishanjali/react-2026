@@ -1,13 +1,14 @@
 import Counter from "./Counter"
 import LiveText from "./LiveText"
 import Image from "./Image"
+import TodoList from "./TodoList"
 const Main = (props)=>{
     let {uname} = props
     let test = 'We are Good students'
     let x = ['apple','tv','mobile','mouse','charger']
     return(
         <div className="main">
-            <p>First component rendering</p>
+            {/* <p>First component rendering</p>
             <h1>THis is main content</h1>
             <p>This example of variable usage</p>
             <p>hi mr {uname}</p>
@@ -20,7 +21,8 @@ const Main = (props)=>{
             }
             <Counter/>
             <LiveText/>
-            <Image/>
+            <Image/> */}
+            <TodoList/>
         </div>
     )
 }

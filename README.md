@@ -36,3 +36,7 @@ If you are developing a production application, we recommend using TypeScript wi
 ## image app
     --with this we learned how to import an image
     --and also conditional rendering with ternary opeartor(if test?true :false ) and && only for true
+
+## todo list
+    --with the help of this, we learned the useref hook and map,filter functions usage
+    --array update in usestate
