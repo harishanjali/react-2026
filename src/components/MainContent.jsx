@@ -2,6 +2,7 @@ import Counter from "./Counter"
 import LiveText from "./LiveText"
 import Image from "./Image"
 import TodoList from "./TodoList"
+import ProductView from "./productView"
 const Main = (props)=>{
     let {uname} = props
     let test = 'We are Good students'
@@ -21,8 +22,9 @@ const Main = (props)=>{
             }
             <Counter/>
             <LiveText/> */}
-            <Image/>
+            {/* <Image/> */}
             {/* <TodoList/> */}
+            <ProductView/>
         </div>
     )
 }

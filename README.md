@@ -48,3 +48,9 @@ If you are developing a production application, we recommend using TypeScript wi
     --component mounting
     --component updating phase
     -- component unmounting phase
+
+## combined the front end app with backend, with cors headers,
+    --now using axios to use apis
+    --to maintain the data organised
+    --and use in components
+    --installed react loader spinner
