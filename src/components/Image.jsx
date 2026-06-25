@@ -1,9 +1,19 @@
 import image from '../assets/react_image.png'
 import '../css/image.css'
-import { useState } from 'react'
-
+// import { useState,useEffect } from 'react'
+import {add,sub} from './operations'
+import React from "react"
+// import operations from './operations'
 const Image = ()=>{
-    let [flag,setFlag] = useState(true)
+    let [flag,setFlag] = React.useState(true)
+    React.useEffect(()=>{
+        console.log('Component Mounted')
+        let res = sub(10,20)
+        console.log(res)
+        return ()=>{
+            console.log('Component unmounted')
+        }
+    },[])
     let ShowHide = ()=>{
         setFlag(!flag)
     }

@@ -20,9 +20,9 @@ const Main = (props)=>{
                 })
             }
             <Counter/>
-            <LiveText/>
-            <Image/> */}
-            <TodoList/>
+            <LiveText/> */}
+            <Image/>
+            {/* <TodoList/> */}
         </div>
     )
 }

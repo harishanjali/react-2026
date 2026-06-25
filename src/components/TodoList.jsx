@@ -6,6 +6,7 @@ const TodoList = ()=>{
     let addItem = ()=>{
         let item = inputRef.current.value
         setItem([...items,item])
+        inputRef=''
     }
     let removeItem = (idx)=>{
         let item = items.filter((each,i)=>{

@@ -40,3 +40,11 @@ If you are developing a production application, we recommend using TypeScript wi
 ## todo list
     --with the help of this, we learned the useref hook and map,filter functions usage
     --array update in usestate
+
+## useEffect hook is used to perform side actions, we can before mounting and after mounting
+    --dependency array helps to render the component based on specific state variable change
+    --if no dependecy array, then component will re render every time when the state variable chanages.
+## react component life cycle
+    --component mounting
+    --component updating phase
+    -- component unmounting phase
