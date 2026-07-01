@@ -1,17 +1,18 @@
-import {DNA} from 'react-loader-spinner'
+import {ThreeCircles} from 'react-loader-spinner'
 import '../css/spinner.css'
 
 const Spinner = ()=>{
     return(
         <div className='spinner-container'>
-            <DNA
+            <ThreeCircles
                 visible={true}
-                height="80"
-                width="80"
-                ariaLabel="dna-loading"
+                height="100"
+                width="100"
+                color="#4fa94d"
+                ariaLabel="three-circles-loading"
                 wrapperStyle={{}}
-                wrapperClass="dna-wrapper"
-            />
+                wrapperClass=""
+                />
         </div>
     )
 }

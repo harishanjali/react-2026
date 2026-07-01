@@ -54,3 +54,10 @@ If you are developing a production application, we recommend using TypeScript wi
     --to maintain the data organised
     --and use in components
     --installed react loader spinner
+    -- npm install react-loader-spinner
+
+## react router dom
+    --adding router to app to travel over the app using the url
+    --adding the browser router to app
+    --adding sub urls to apps where you want got
+    --npm install react-router-dom

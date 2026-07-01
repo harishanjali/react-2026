@@ -22,7 +22,7 @@ const ProductView = ()=>{
         }).finally(()=>{
             setLoad(false)
         })
-        },2000)
+        },1000)
         
     },[currenturl])
     const nextUrl = ()=>{
