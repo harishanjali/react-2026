@@ -6,6 +6,9 @@ import ProductView from "./productView"
 import { Route,Routes } from "react-router-dom"
 import CreateProduct from "./CreateProduct"
 import UpdateProduct from "./UpdateProduct"
+import Login from "./Login"
+import Register from "./Register"
+import ProtectedRoute from "./ProtectedRoute"
 const Main = (props)=>{
     let {uname} = props
     let test = 'We are Good students'
@@ -13,11 +16,14 @@ const Main = (props)=>{
     return(
         <div className="main">
             <Routes>
-                <Route path="/" element={<TodoList/>}/>
-                <Route path="/view" element={<ProductView/>}/>
-                <Route path="/create" element={<CreateProduct/>}/>
-                <Route path="/update/:id" element={<UpdateProduct/>}/>
-
+                <Route element={<ProtectedRoute/>}>
+                    <Route path="/" element={<TodoList/>}/>
+                    <Route path="/view" element={<ProductView/>}/>
+                    <Route path="/create" element={<CreateProduct/>}/>
+                    <Route path="/update/:id" element={<UpdateProduct/>}/>
+                </Route>
+                <Route path='/login' element={<Login/>}/>
+                <Route path='/register' element={<Register/>}/>
             </Routes>
         </div>
     )

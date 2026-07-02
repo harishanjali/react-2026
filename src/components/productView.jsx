@@ -2,12 +2,17 @@ import { useEffect,useState,useRef } from "react"
 import axios from "axios"
 import ProductCard from "./ProductCard"
 import Spinner from "./spinner"
+import { useLocation } from "react-router-dom"
 const ProductView = ()=>{
+    const location = useLocation()
     const [loading,setLoad] = useState(true)
-    const [currenturl,setCurrentUrl]=useState('http://127.0.0.1:8000/api/products')
+    const [currenturl, setCurrentUrl] = useState(
+        location.state?.currentPage || "http://127.0.0.1:8000/api/products"
+    );
     let [data,setData] = useState([])
     const next = useRef(null)
     const prev = useRef(null)
+    // let currentPage = location.state?.currentPage || 'http://127.0.0.1:8000/api/products'
     useEffect(()=>{
         setLoad(true)
         setTimeout(()=>{
@@ -47,7 +52,7 @@ const ProductView = ()=>{
                 {
                     data.map((each)=>{
                         return(
-                            <ProductCard prdData={each} key={each.id}/>
+                            <ProductCard prdData={each} key={each.id} currentPage={currenturl}/>
                         )
                         
                     })

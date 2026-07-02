@@ -1,12 +1,14 @@
 import '../css/productcard.css'
-
+import { Link } from 'react-router-dom'
 const ProductCard = (props)=>{
-    const {prdData} = props
-    const {pname,pprice,image} = prdData
+    const {prdData,currentPage} = props
+    const {pname,pprice,image,id} = prdData
     // console.log(pname)
     return(
             <div className="card me-4 mb-4 product-card flex-end" style={{width: '18rem'}}>
-                <img src={image&&'http://127.0.0.1:8000'+image} className="card-img-top product-image" alt="..."/>
+                <Link to={`/update/${id}`} state={{currentPage}}>
+                    <img src={image&&'http://127.0.0.1:8000'+image} className="card-img-top product-image" alt="..."/>
+                </Link>
                 <div className="card-body">
                     <p className="card-text">Product Name: {pname}</p>
                     <p className="card-text">Product Price: Rs.{pprice}</p>

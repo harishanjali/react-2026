@@ -61,3 +61,12 @@ If you are developing a production application, we recommend using TypeScript wi
     --adding the browser router to app
     --adding sub urls to apps where you want got
     --npm install react-router-dom
+
+## useContext,Usenavigate,protected route
+    --added protection to routes
+    --storing jwt token in local storage
+    --accessing the token in global context
+    --attached the authcontext provider to app
+    --so that we can access anywhere in the app
+    --added logout functionality
+    --after logout the token will deleted in localstorage
