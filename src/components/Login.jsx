@@ -8,7 +8,10 @@ const Login = ()=>{
     let uname = useRef()
     let password = useRef()
     let navigate = useNavigate()
-    const {login} = useAuth()
+    const {login,token} = useAuth()
+    if(token){
+        navigate('/')
+    }
     let userLogin = ()=>{
         setLoad(true)
         let login_url='http://127.0.0.1:8000/api/login/'

@@ -3,6 +3,7 @@ import axios from "axios"
 import ProductCard from "./ProductCard"
 import Spinner from "./spinner"
 import { useLocation } from "react-router-dom"
+import { useAuth } from "../context/Authcontext"
 const ProductView = ()=>{
     const location = useLocation()
     const [loading,setLoad] = useState(true)
@@ -12,12 +13,16 @@ const ProductView = ()=>{
     let [data,setData] = useState([])
     const next = useRef(null)
     const prev = useRef(null)
+    const {token} = useAuth()
     // let currentPage = location.state?.currentPage || 'http://127.0.0.1:8000/api/products'
     useEffect(()=>{
         setLoad(true)
+        let config = {"headers":{
+            "Authorization":"Bearer "+ token
+        }}
         setTimeout(()=>{
             // let url = 'http://127.0.0.1:8000/api/products'
-            axios.get(currenturl).then((resp)=>{
+            axios.get(currenturl,config).then((resp)=>{
             console.log(resp.data.results)
             next.current = resp.data.next
             prev.current = resp.data.previous
